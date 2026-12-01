@@ -12589,6 +12589,93 @@
       "total_value": 1.736944,
       "total_pnl_tao": 0.736944,
       "total_pnl_pct": 73.69
+    },
+    {
+      "date": "2026-12-01",
+      "balance": 0.366389,
+      "positions": {
+        "0": {
+          "name": "SN0",
+          "tokens": 0.270498,
+          "price": 0.0,
+          "tao_value": 0,
+          "cost_basis": 0,
+          "pnl_tao": 0,
+          "pnl_pct": 0,
+          "emission": "\u03c40.000000000",
+          "hotkey": "5E2LP6EnZ54m3wS8s1yP..."
+        },
+        "4": {
+          "name": "Targon",
+          "tokens": 5.407746,
+          "price": 0.05194785,
+          "tao_value": 0.280921,
+          "cost_basis": 0.1,
+          "pnl_tao": 0.180921,
+          "pnl_pct": 180.92,
+          "emission": "\u200e45.294433967\u03b4\u200e",
+          "hotkey": "5Hp18g9P8hLGKp9W3ZDr..."
+        },
+        "14": {
+          "name": "SN14",
+          "tokens": 26.683558,
+          "price": 0.00843427,
+          "tao_value": 0.225056,
+          "cost_basis": 0,
+          "pnl_tao": 0.225056,
+          "pnl_pct": 0,
+          "emission": "\u200e3.494538320\u03be\u200e",
+          "hotkey": "5FxbrVDh7brAup3eneqG..."
+        },
+        "44": {
+          "name": "SN44",
+          "tokens": 7.579351,
+          "price": 0.02627956,
+          "tao_value": 0.199182,
+          "cost_basis": 0,
+          "pnl_tao": 0.199182,
+          "pnl_pct": 0,
+          "emission": "\u200e4.006186254\u05e3\u200e",
+          "hotkey": "5DFwFpurRFaT5VtjdsAT..."
+        },
+        "51": {
+          "name": "SN51",
+          "tokens": 4.144387,
+          "price": 0.11566433,
+          "tao_value": 0.479358,
+          "cost_basis": 0,
+          "pnl_tao": 0.479358,
+          "pnl_pct": 0,
+          "emission": "\u200e1.416626291\u05ea\u200e",
+          "hotkey": "5F7X5UpKSr26KU3jKfpL..."
+        },
+        "53": {
+          "name": "SN53",
+          "tokens": 0.0,
+          "price": 0.02896197,
+          "tao_value": 0.0,
+          "cost_basis": 0,
+          "pnl_tao": 0.0,
+          "pnl_pct": 0,
+          "emission": "\u200e23.867855340\u0628\u200e",
+          "hotkey": "5CsvRJXuR955WojnGMdo..."
+        },
+        "68": {
+          "name": "SN68",
+          "tokens": 11.912315,
+          "price": 0.01474882,
+          "tao_value": 0.175693,
+          "cost_basis": 0,
+          "pnl_tao": 0.175693,
+          "pnl_pct": 0,
+          "emission": "\u200e34.976807108\u0638\u200e",
+          "hotkey": "5HmBXdq8NjV6Ns97n9yV..."
+        }
+      },
+      "total_staked_value": 1.360209,
+      "total_value": 1.726599,
+      "total_pnl_tao": 0.726599,
+      "total_pnl_pct": 72.66
     }
   ],
   "initial_date": "2026-04-07"
