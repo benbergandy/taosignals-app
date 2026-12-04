@@ -3498,5 +3498,29 @@
     "tao": 90.0,
     "alpha_tokens": 15242.387555,
     "entry_price": 0.00590459
+  },
+  {
+    "date": "2026-12-04",
+    "type": "EXIT",
+    "netuid": 15,
+    "name": "ORO",
+    "tao": 79.5697,
+    "alpha_tokens": 5412.981591,
+    "exit_price": 0.01469979,
+    "entry_price": 0.0167019,
+    "entry_date": "2026-11-19",
+    "cost_basis_tao": 90.0,
+    "realized_pnl_tao": -10.4303,
+    "realized_pnl_pct": -11.59,
+    "days_held": 15
+  },
+  {
+    "date": "2026-12-04",
+    "type": "ENTRY",
+    "netuid": 19,
+    "name": "blockmachine",
+    "tao": 90.0,
+    "alpha_tokens": 12024.125202,
+    "entry_price": 0.00748495
   }
 ]
