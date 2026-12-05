@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-04 12:07 UTC",
-  "date": "2026-12-04",
-  "regime": "NORMAL",
+  "generated_at": "2026-12-05 12:07 UTC",
+  "date": "2026-12-05",
+  "regime": "CAUTION",
   "composite_score": 0.395,
   "indicators": {
     "drawdown_velocity": {
       "severity": 0.1,
-      "cum_3d_pct": -1.14,
-      "cum_7d_pct": 646.95,
-      "avg_daily_pct": 68.064
+      "cum_3d_pct": 44.26,
+      "cum_7d_pct": 80.68,
+      "avg_daily_pct": 68.8159
     },
     "correlation_spike": {
       "severity": 0.6,
-      "recent_corr": 0.3897,
-      "baseline_corr": 0.0939,
-      "spike": 0.2958
+      "recent_corr": 0.3081,
+      "baseline_corr": 0.0849,
+      "spike": 0.2232
     },
     "flow_direction": {
       "severity": 0.8,
@@ -23,23 +23,23 @@
     },
     "pool_drain": {
       "severity": 0,
-      "avg_change_7d_pct": 3.25,
-      "pct_draining": 18.8,
-      "proj_7d_pct": 3.25
+      "avg_change_7d_pct": 3.76,
+      "pct_draining": 15.5,
+      "proj_7d_pct": 3.76
     },
     "breadth": {
       "severity": 0.6,
-      "pct_negative": 89.0,
-      "n_negative": 89,
-      "n_total": 100
+      "pct_negative": 78.6,
+      "n_negative": 81,
+      "n_total": 103
     }
   },
   "adjustments": {
-    "root_stake_increase": 0.0,
-    "max_volatility_multiplier": 1.0,
-    "max_drawdown_multiplier": 1.0,
-    "min_sortino_increase": 0.0,
+    "root_stake_increase": 0.1,
+    "max_volatility_multiplier": 0.75,
+    "max_drawdown_multiplier": 0.75,
+    "min_sortino_increase": 0.25,
     "liquidity_tier_upgrade": 0,
-    "description": "Normal conditions \u2014 portfolio runs as designed"
+    "description": "Elevated risk \u2014 tighten filters, increase root stake 10%"
   }
 }
