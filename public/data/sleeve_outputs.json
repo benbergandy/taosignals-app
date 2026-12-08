@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-07",
-  "generated_at": "2026-12-07T12:09:10.760421+00:00",
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T12:08:58.968748+00:00",
   "filter_universe_size": 40,
   "sleeves": {
     "satellite": {
@@ -12,454 +12,454 @@
         {
           "netuid": 120,
           "name": "Affine",
-          "score": 0.6502208894431497,
+          "score": 0.6664548879709981,
           "rank": 1,
-          "tao_in": 73788.643,
-          "moving_price": 0.03889542,
-          "emission_share_pct": 3.366
+          "tao_in": 73692.1729,
+          "moving_price": 0.03879295,
+          "emission_share_pct": 3.3064
         },
         {
           "netuid": 77,
           "name": "Liquidity",
-          "score": 0.5621769097170515,
+          "score": 0.5783529507656806,
           "rank": 2,
-          "tao_in": 10866.3225,
-          "moving_price": 0.00420159,
-          "emission_share_pct": 0.2976
+          "tao_in": 10864.9838,
+          "moving_price": 0.00419476,
+          "emission_share_pct": 0.2933
         },
         {
           "netuid": 17,
           "name": "404\u2014GEN",
-          "score": 0.5440321618300469,
+          "score": 0.5540435863693844,
           "rank": 3,
-          "tao_in": 20711.5167,
-          "moving_price": 0.00560481,
-          "emission_share_pct": 0.3731
+          "tao_in": 20712.0097,
+          "moving_price": 0.00559047,
+          "emission_share_pct": 0.3679
         },
         {
           "netuid": 19,
           "name": "blockmachine",
-          "score": 0.4991550053571024,
+          "score": 0.5102956271335217,
           "rank": 4,
-          "tao_in": 28414.1512,
-          "moving_price": 0.00747481,
-          "emission_share_pct": 0.4994
+          "tao_in": 28508.9633,
+          "moving_price": 0.00751267,
+          "emission_share_pct": 0.4957
         },
         {
           "netuid": 1,
           "name": "Apex",
-          "score": 0.4817219143285064,
+          "score": 0.4875250340329055,
           "rank": 5,
-          "tao_in": 20399.8078,
-          "moving_price": 0.00514908,
-          "emission_share_pct": 0.0909
-        },
-        {
-          "netuid": 81,
-          "name": "Reliquary",
-          "score": 0.4310591165451689,
-          "rank": 6,
-          "tao_in": 15296.4998,
-          "moving_price": 0.0044238,
-          "emission_share_pct": 0.322
-        },
-        {
-          "netuid": 56,
-          "name": "Gradients",
-          "score": 0.42532849524535843,
-          "rank": 7,
-          "tao_in": 47789.2272,
-          "moving_price": 0.01342336,
-          "emission_share_pct": 0.8927
+          "tao_in": 20405.9304,
+          "moving_price": 0.00513358,
+          "emission_share_pct": 0.0685
         },
         {
           "netuid": 24,
           "name": "ms.computer",
-          "score": 0.4092091982349586,
+          "score": 0.4623587850185388,
+          "rank": 6,
+          "tao_in": 14520.0731,
+          "moving_price": 0.01070514,
+          "emission_share_pct": 0.7142
+        },
+        {
+          "netuid": 81,
+          "name": "Reliquary",
+          "score": 0.4485736540014029,
+          "rank": 7,
+          "tao_in": 15307.4937,
+          "moving_price": 0.0044354,
+          "emission_share_pct": 0.3178
+        },
+        {
+          "netuid": 56,
+          "name": "Gradients",
+          "score": 0.42480098165093844,
           "rank": 8,
-          "tao_in": 14715.9533,
-          "moving_price": 0.0109335,
-          "emission_share_pct": 0.7447
+          "tao_in": 47983.5142,
+          "moving_price": 0.0133861,
+          "emission_share_pct": 0.8873
         },
         {
           "netuid": 44,
           "name": "Score",
-          "score": 0.3738790411691257,
+          "score": 0.3804696103838796,
           "rank": 9,
-          "tao_in": 58559.7386,
-          "moving_price": 0.02603122,
-          "emission_share_pct": 1.7626
+          "tao_in": 58576.8642,
+          "moving_price": 0.02621823,
+          "emission_share_pct": 1.7383
         },
         {
-          "netuid": 107,
-          "name": "Minos",
-          "score": 0.3626177637240777,
+          "netuid": 15,
+          "name": "ORO",
+          "score": 0.3787158375226417,
           "rank": 10,
-          "tao_in": 17893.9141,
-          "moving_price": 0.02005943,
-          "emission_share_pct": 2.6885
+          "tao_in": 12592.2372,
+          "moving_price": 0.01357634,
+          "emission_share_pct": 1.7977
         }
       ],
       "full_score_table": [
         {
           "netuid": 120,
           "name": "Affine",
-          "score": 0.6502208894431497,
+          "score": 0.6664548879709981,
           "rank": 1,
-          "tao_in": 73788.643,
-          "moving_price": 0.03889542,
-          "emission_share_pct": 3.366
+          "tao_in": 73692.1729,
+          "moving_price": 0.03879295,
+          "emission_share_pct": 3.3064
         },
         {
           "netuid": 77,
           "name": "Liquidity",
-          "score": 0.5621769097170515,
+          "score": 0.5783529507656806,
           "rank": 2,
-          "tao_in": 10866.3225,
-          "moving_price": 0.00420159,
-          "emission_share_pct": 0.2976
+          "tao_in": 10864.9838,
+          "moving_price": 0.00419476,
+          "emission_share_pct": 0.2933
         },
         {
           "netuid": 17,
           "name": "404\u2014GEN",
-          "score": 0.5440321618300469,
+          "score": 0.5540435863693844,
           "rank": 3,
-          "tao_in": 20711.5167,
-          "moving_price": 0.00560481,
-          "emission_share_pct": 0.3731
+          "tao_in": 20712.0097,
+          "moving_price": 0.00559047,
+          "emission_share_pct": 0.3679
         },
         {
           "netuid": 19,
           "name": "blockmachine",
-          "score": 0.4991550053571024,
+          "score": 0.5102956271335217,
           "rank": 4,
-          "tao_in": 28414.1512,
-          "moving_price": 0.00747481,
-          "emission_share_pct": 0.4994
+          "tao_in": 28508.9633,
+          "moving_price": 0.00751267,
+          "emission_share_pct": 0.4957
         },
         {
           "netuid": 1,
           "name": "Apex",
-          "score": 0.4817219143285064,
+          "score": 0.4875250340329055,
           "rank": 5,
-          "tao_in": 20399.8078,
-          "moving_price": 0.00514908,
-          "emission_share_pct": 0.0909
-        },
-        {
-          "netuid": 81,
-          "name": "Reliquary",
-          "score": 0.4310591165451689,
-          "rank": 6,
-          "tao_in": 15296.4998,
-          "moving_price": 0.0044238,
-          "emission_share_pct": 0.322
-        },
-        {
-          "netuid": 56,
-          "name": "Gradients",
-          "score": 0.42532849524535843,
-          "rank": 7,
-          "tao_in": 47789.2272,
-          "moving_price": 0.01342336,
-          "emission_share_pct": 0.8927
+          "tao_in": 20405.9304,
+          "moving_price": 0.00513358,
+          "emission_share_pct": 0.0685
         },
         {
           "netuid": 24,
           "name": "ms.computer",
-          "score": 0.4092091982349586,
+          "score": 0.4623587850185388,
+          "rank": 6,
+          "tao_in": 14520.0731,
+          "moving_price": 0.01070514,
+          "emission_share_pct": 0.7142
+        },
+        {
+          "netuid": 81,
+          "name": "Reliquary",
+          "score": 0.4485736540014029,
+          "rank": 7,
+          "tao_in": 15307.4937,
+          "moving_price": 0.0044354,
+          "emission_share_pct": 0.3178
+        },
+        {
+          "netuid": 56,
+          "name": "Gradients",
+          "score": 0.42480098165093844,
           "rank": 8,
-          "tao_in": 14715.9533,
-          "moving_price": 0.0109335,
-          "emission_share_pct": 0.7447
+          "tao_in": 47983.5142,
+          "moving_price": 0.0133861,
+          "emission_share_pct": 0.8873
         },
         {
           "netuid": 44,
           "name": "Score",
-          "score": 0.3738790411691257,
+          "score": 0.3804696103838796,
           "rank": 9,
-          "tao_in": 58559.7386,
-          "moving_price": 0.02603122,
-          "emission_share_pct": 1.7626
-        },
-        {
-          "netuid": 107,
-          "name": "Minos",
-          "score": 0.3626177637240777,
-          "rank": 10,
-          "tao_in": 17893.9141,
-          "moving_price": 0.02005943,
-          "emission_share_pct": 2.6885
+          "tao_in": 58576.8642,
+          "moving_price": 0.02621823,
+          "emission_share_pct": 1.7383
         },
         {
           "netuid": 15,
           "name": "ORO",
-          "score": 0.34070222826199853,
-          "rank": 11,
-          "tao_in": 12581.2011,
-          "moving_price": 0.01358915,
-          "emission_share_pct": 1.8293
+          "score": 0.3787158375226417,
+          "rank": 10,
+          "tao_in": 12592.2372,
+          "moving_price": 0.01357634,
+          "emission_share_pct": 1.7977
         },
         {
-          "netuid": 62,
-          "name": "Ridges",
-          "score": 0.3394487031225777,
-          "rank": 12,
-          "tao_in": 23894.5109,
-          "moving_price": 0.00644173,
-          "emission_share_pct": 0.4609
+          "netuid": 107,
+          "name": "Minos",
+          "score": 0.36982609077301903,
+          "rank": 11,
+          "tao_in": 17946.1209,
+          "moving_price": 0.02006504,
+          "emission_share_pct": 2.6525
         },
         {
           "netuid": 51,
           "name": "lium.io",
-          "score": 0.3105866645366196,
+          "score": 0.34856263016875644,
+          "rank": 12,
+          "tao_in": 182365.6761,
+          "moving_price": 0.10679314,
+          "emission_share_pct": 7.1182
+        },
+        {
+          "netuid": 62,
+          "name": "Ridges",
+          "score": 0.3427916598917558,
           "rank": 13,
-          "tao_in": 182122.2725,
-          "moving_price": 0.10716824,
-          "emission_share_pct": 7.2047
+          "tao_in": 23858.2674,
+          "moving_price": 0.00644683,
+          "emission_share_pct": 0.4531
         },
         {
           "netuid": 124,
           "name": "Swarm",
-          "score": 0.30910819343902507,
+          "score": 0.33496798269159045,
           "rank": 14,
-          "tao_in": 10751.8436,
-          "moving_price": 0.00670145,
-          "emission_share_pct": 0.5305
+          "tao_in": 10728.8773,
+          "moving_price": 0.00665156,
+          "emission_share_pct": 0.5203
         },
         {
           "netuid": 13,
           "name": "Data Universe",
-          "score": 0.30851120760607265,
+          "score": 0.31497178607810605,
           "rank": 15,
-          "tao_in": 15828.8637,
-          "moving_price": 0.00351277,
-          "emission_share_pct": 0.0038
-        },
-        {
-          "netuid": 14,
-          "name": "Cacheon",
-          "score": 0.2886372602600407,
-          "rank": 16,
-          "tao_in": 24618.1561,
-          "moving_price": 0.00839931,
-          "emission_share_pct": 0.5664
+          "tao_in": 15818.6967,
+          "moving_price": 0.00350558,
+          "emission_share_pct": 0.003
         },
         {
           "netuid": 64,
           "name": "Chutes",
-          "score": 0.2858638884129072,
-          "rank": 17,
-          "tao_in": 188677.7053,
-          "moving_price": 0.0583577,
-          "emission_share_pct": 3.7899
+          "score": 0.3070098310496233,
+          "rank": 16,
+          "tao_in": 188206.3428,
+          "moving_price": 0.05810675,
+          "emission_share_pct": 3.718
         },
         {
-          "netuid": 12,
-          "name": "Horde",
-          "score": 0.23898465404574012,
-          "rank": 18,
-          "tao_in": 12472.1817,
-          "moving_price": 0.00463942,
-          "emission_share_pct": 0.0
+          "netuid": 14,
+          "name": "Cacheon",
+          "score": 0.30175303894521993,
+          "rank": 17,
+          "tao_in": 24589.8234,
+          "moving_price": 0.0083808,
+          "emission_share_pct": 0.5571
         },
         {
           "netuid": 68,
           "name": "NOVA",
-          "score": 0.23414973602952002,
-          "rank": 19,
-          "tao_in": 38396.216,
-          "moving_price": 0.01509738,
-          "emission_share_pct": 1.0397
-        },
-        {
-          "netuid": 5,
-          "name": "Hone",
-          "score": 0.21688091629200226,
-          "rank": 20,
-          "tao_in": 33282.3722,
-          "moving_price": 0.01191156,
-          "emission_share_pct": 0.824
-        },
-        {
-          "netuid": 4,
-          "name": "Targon",
-          "score": 0.21391891364729962,
-          "rank": 21,
-          "tao_in": 136055.7021,
-          "moving_price": 0.05134307,
-          "emission_share_pct": 3.3244
+          "score": 0.26236517683265437,
+          "rank": 18,
+          "tao_in": 38391.0062,
+          "moving_price": 0.01508239,
+          "emission_share_pct": 1.0246
         },
         {
           "netuid": 34,
           "name": "Yugos",
-          "score": 0.21377066414539142,
+          "score": 0.24700608021848933,
+          "rank": 19,
+          "tao_in": 34205.5298,
+          "moving_price": 0.01083892,
+          "emission_share_pct": 0.7462
+        },
+        {
+          "netuid": 4,
+          "name": "Targon",
+          "score": 0.24630152840518243,
+          "rank": 20,
+          "tao_in": 136044.7996,
+          "moving_price": 0.05123865,
+          "emission_share_pct": 3.2768
+        },
+        {
+          "netuid": 12,
+          "name": "Horde",
+          "score": 0.24481523916874076,
+          "rank": 21,
+          "tao_in": 12458.5495,
+          "moving_price": 0.004635,
+          "emission_share_pct": 0.0
+        },
+        {
+          "netuid": 5,
+          "name": "Hone",
+          "score": 0.2440986371768284,
           "rank": 22,
-          "tao_in": 34208.7078,
-          "moving_price": 0.0108455,
-          "emission_share_pct": 0.7571
+          "tao_in": 33255.1764,
+          "moving_price": 0.01189617,
+          "emission_share_pct": 0.8109
         },
         {
           "netuid": 41,
           "name": "Almanac",
-          "score": 0.07326888219918848,
+          "score": 0.10648708985959919,
           "rank": 23,
-          "tao_in": 15839.3484,
-          "moving_price": 0.00718488,
-          "emission_share_pct": 0.5093
+          "tao_in": 15862.7425,
+          "moving_price": 0.00727958,
+          "emission_share_pct": 0.5034
         },
         {
           "netuid": 93,
           "name": "Bitcast",
-          "score": 0.06488969567229637,
+          "score": 0.06727875139596946,
           "rank": 24,
-          "tao_in": 21420.5076,
-          "moving_price": 0.0135495,
-          "emission_share_pct": 1.0234
-        },
-        {
-          "netuid": 48,
-          "name": "Quantum Compute",
-          "score": 0.021043639007039663,
-          "rank": 25,
-          "tao_in": 15449.5007,
-          "moving_price": 0.00814651,
-          "emission_share_pct": 0.5569
+          "tao_in": 21522.9205,
+          "moving_price": 0.01370512,
+          "emission_share_pct": 1.0176
         },
         {
           "netuid": 75,
           "name": "Hippius",
-          "score": 0.002104609500023863,
+          "score": 0.041095030215308574,
+          "rank": 25,
+          "tao_in": 34202.3845,
+          "moving_price": 0.01676347,
+          "emission_share_pct": 1.1705
+        },
+        {
+          "netuid": 48,
+          "name": "Quantum Compute",
+          "score": 0.03210250056493164,
           "rank": 26,
-          "tao_in": 34102.8102,
-          "moving_price": 0.01670152,
-          "emission_share_pct": 1.1809
+          "tao_in": 15559.7478,
+          "moving_price": 0.00823835,
+          "emission_share_pct": 0.5567
         },
         {
           "netuid": 28,
           "name": "SayGM",
-          "score": -0.04489794355183503,
+          "score": -0.04535434796001868,
           "rank": 27,
-          "tao_in": 24259.5535,
-          "moving_price": 0.02138288,
-          "emission_share_pct": 1.4036
+          "tao_in": 24773.2513,
+          "moving_price": 0.02188328,
+          "emission_share_pct": 1.4415
         },
         {
           "netuid": 33,
-          "name": "ReadyAI",
-          "score": -0.06321218225262575,
+          "name": "SN33",
+          "score": -0.11242556222605918,
           "rank": 28,
-          "tao_in": 13055.4371,
-          "moving_price": 0.00366265,
-          "emission_share_pct": 0.1599
-        },
-        {
-          "netuid": 53,
-          "name": "engy",
-          "score": -0.13148674624262105,
-          "rank": 29,
-          "tao_in": 37508.9663,
-          "moving_price": 0.02951589,
-          "emission_share_pct": 1.9918
+          "tao_in": 12980.6905,
+          "moving_price": 0.00375322,
+          "emission_share_pct": 0.1454
         },
         {
           "netuid": 8,
           "name": "Vanta",
-          "score": -0.18996580632482452,
+          "score": -0.13782003747524962,
+          "rank": 29,
+          "tao_in": 94511.0996,
+          "moving_price": 0.03729213,
+          "emission_share_pct": 2.4329
+        },
+        {
+          "netuid": 53,
+          "name": "engy",
+          "score": -0.138832020302224,
           "rank": 30,
-          "tao_in": 94758.2049,
-          "moving_price": 0.03742519,
-          "emission_share_pct": 2.4809
+          "tao_in": 38451.1981,
+          "moving_price": 0.03068396,
+          "emission_share_pct": 2.0617
         },
         {
           "netuid": 9,
           "name": "iota",
-          "score": -0.20770929396648138,
+          "score": -0.1878777844363495,
           "rank": 31,
-          "tao_in": 54144.8585,
-          "moving_price": 0.02388247,
-          "emission_share_pct": 1.5756
+          "tao_in": 54213.7504,
+          "moving_price": 0.023963,
+          "emission_share_pct": 1.557
         },
         {
           "netuid": 39,
           "name": "Kokoah",
-          "score": -0.21133635917743515,
+          "score": -0.23258484909528476,
           "rank": 32,
-          "tao_in": 18792.8402,
-          "moving_price": 0.00776496,
-          "emission_share_pct": 0.518
+          "tao_in": 19107.1969,
+          "moving_price": 0.00796449,
+          "emission_share_pct": 0.5278
         },
         {
           "netuid": 3,
           "name": "Teutonic",
-          "score": -0.36466297914023543,
+          "score": -0.29031313583464724,
           "rank": 33,
-          "tao_in": 63795.7948,
-          "moving_price": 0.01744778,
-          "emission_share_pct": 1.1559
+          "tao_in": 63715.8229,
+          "moving_price": 0.01738833,
+          "emission_share_pct": 1.1369
         },
         {
           "netuid": 52,
           "name": "Dojo",
-          "score": -0.4039331390008768,
+          "score": -0.396953336477661,
           "rank": 34,
-          "tao_in": 16941.7731,
-          "moving_price": 0.00565517,
+          "tao_in": 16944.822,
+          "moving_price": 0.00565377,
+          "emission_share_pct": 0.0
+        },
+        {
+          "netuid": 50,
+          "name": "Synth",
+          "score": -0.5732733549636457,
+          "rank": 35,
+          "tao_in": 12597.2771,
+          "moving_price": 0.00594922,
+          "emission_share_pct": 0.4107
+        },
+        {
+          "netuid": 10,
+          "name": "Pareton",
+          "score": -0.6098447831676245,
+          "rank": 36,
+          "tao_in": 11952.2094,
+          "moving_price": 0.00335105,
           "emission_share_pct": 0.0
         },
         {
           "netuid": 110,
           "name": "Green Compute",
-          "score": -0.6058833591238864,
-          "rank": 35,
-          "tao_in": 12800.2646,
-          "moving_price": 0.02521513,
-          "emission_share_pct": 2.5218
-        },
-        {
-          "netuid": 50,
-          "name": "Synth",
-          "score": -0.6082204690037628,
-          "rank": 36,
-          "tao_in": 12518.3566,
-          "moving_price": 0.00601439,
-          "emission_share_pct": 0.4115
-        },
-        {
-          "netuid": 10,
-          "name": "Pareton",
-          "score": -0.6150345287052491,
+          "score": -0.6346925362274047,
           "rank": 37,
-          "tao_in": 12047.6428,
-          "moving_price": 0.00333668,
-          "emission_share_pct": 0.0
+          "tao_in": 13598.2825,
+          "moving_price": 0.02723665,
+          "emission_share_pct": 2.7897
         },
         {
           "netuid": 95,
           "name": "Actual",
-          "score": -0.6557511079548397,
+          "score": -0.6498369499855189,
           "rank": 38,
-          "tao_in": 18580.8334,
-          "moving_price": 0.01806551,
+          "tao_in": 17965.3328,
+          "moving_price": 0.01837353,
           "emission_share_pct": 0.0
         },
         {
           "netuid": 11,
           "name": "TrajectoryRL",
-          "score": -0.755625217080037,
+          "score": -0.7371272448860342,
           "rank": 39,
-          "tao_in": 22621.8056,
-          "moving_price": 0.00934808,
-          "emission_share_pct": 0.6316
+          "tao_in": 22460.6133,
+          "moving_price": 0.00927719,
+          "emission_share_pct": 0.6137
         },
         {
           "netuid": 43,
           "name": "Graphite",
-          "score": -0.9107275622624976,
+          "score": -0.9048752267017032,
           "rank": 40,
-          "tao_in": 12083.3736,
-          "moving_price": 0.00382345,
-          "emission_share_pct": 0.0013
+          "tao_in": 12082.3966,
+          "moving_price": 0.00382282,
+          "emission_share_pct": 0.001
         }
       ]
     },
@@ -487,20 +487,20 @@
           "name": "Chutes",
           "score": 0.0,
           "rank": 1,
-          "tao_in": 188677.7053,
-          "moving_price": 0.0583577,
-          "emission_share_pct": 3.7899,
+          "tao_in": 188206.3428,
+          "moving_price": 0.05810675,
+          "emission_share_pct": 3.718,
           "inception_tao_in": 197354.067,
-          "tao_in_drift_pct": -4.4
+          "tao_in_drift_pct": -4.6
         },
         {
           "netuid": 4,
           "name": "Targon",
           "score": 0.0,
           "rank": 2,
-          "tao_in": 136055.7021,
-          "moving_price": 0.05134307,
-          "emission_share_pct": 3.3244,
+          "tao_in": 136044.7996,
+          "moving_price": 0.05123865,
+          "emission_share_pct": 3.2768,
           "inception_tao_in": 129965.3828,
           "tao_in_drift_pct": 4.7
         },
@@ -509,33 +509,33 @@
           "name": "lium.io",
           "score": 0.0,
           "rank": 3,
-          "tao_in": 182122.2725,
-          "moving_price": 0.10716824,
-          "emission_share_pct": 7.2047,
+          "tao_in": 182365.6761,
+          "moving_price": 0.10679314,
+          "emission_share_pct": 7.1182,
           "inception_tao_in": 121430.023,
-          "tao_in_drift_pct": 50.0
+          "tao_in_drift_pct": 50.2
         },
         {
           "netuid": 8,
           "name": "Vanta",
           "score": 0.0,
           "rank": 4,
-          "tao_in": 94758.2049,
-          "moving_price": 0.03742519,
-          "emission_share_pct": 2.4809,
+          "tao_in": 94511.0996,
+          "moving_price": 0.03729213,
+          "emission_share_pct": 2.4329,
           "inception_tao_in": 85359.9499,
-          "tao_in_drift_pct": 11.0
+          "tao_in_drift_pct": 10.7
         },
         {
           "netuid": 120,
           "name": "Affine",
           "score": 0.0,
           "rank": 5,
-          "tao_in": 73788.643,
-          "moving_price": 0.03889542,
-          "emission_share_pct": 3.366,
+          "tao_in": 73692.1729,
+          "moving_price": 0.03879295,
+          "emission_share_pct": 3.3064,
           "inception_tao_in": 84561.9962,
-          "tao_in_drift_pct": -12.7
+          "tao_in_drift_pct": -12.9
         }
       ]
     },
