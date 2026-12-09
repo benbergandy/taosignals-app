@@ -3564,5 +3564,29 @@
     "tao": 20.0,
     "alpha_tokens": 4754.90609,
     "entry_price": 0.00420618
+  },
+  {
+    "date": "2026-12-09",
+    "type": "EXIT",
+    "netuid": 1,
+    "name": "Apex",
+    "tao": 15.5096,
+    "alpha_tokens": 3024.981217,
+    "exit_price": 0.00512717,
+    "entry_price": 0.00867812,
+    "entry_date": "2026-07-03",
+    "cost_basis_tao": 53.0117,
+    "realized_pnl_tao": -37.5021,
+    "realized_pnl_pct": -70.74,
+    "days_held": 159
+  },
+  {
+    "date": "2026-12-09",
+    "type": "ENTRY",
+    "netuid": 24,
+    "name": "ms.computer",
+    "tao": 20.0,
+    "alpha_tokens": 1931.203303,
+    "entry_price": 0.01035624
   }
 ]
