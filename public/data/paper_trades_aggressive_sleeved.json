@@ -3642,5 +3642,29 @@
     "tao": 150.0,
     "alpha_tokens": 14484.024774,
     "entry_price": 0.01035624
+  },
+  {
+    "date": "2026-12-12",
+    "type": "EXIT",
+    "netuid": 19,
+    "name": "blockmachine",
+    "tao": 148.3505,
+    "alpha_tokens": 20045.465142,
+    "exit_price": 0.0074007,
+    "entry_price": 0.00748495,
+    "entry_date": "2026-12-04",
+    "cost_basis_tao": 150.0,
+    "realized_pnl_tao": -1.6495,
+    "realized_pnl_pct": -1.1,
+    "days_held": 8
+  },
+  {
+    "date": "2026-12-12",
+    "type": "ENTRY",
+    "netuid": 1,
+    "name": "Apex",
+    "tao": 150.0,
+    "alpha_tokens": 29708.914834,
+    "entry_price": 0.00504899
   }
 ]
