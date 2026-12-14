@@ -3815,5 +3815,24 @@
     "benchmark_root": 1017.45,
     "alpha_vs_eq": 37.78,
     "alpha_vs_mcw": 52.99
+  },
+  {
+    "date": "2026-12-14",
+    "profile": "balanced_with_deep_sleeved",
+    "model": "core_v3_pca_var_weighted",
+    "portfolio_value": 1283.55,
+    "pnl_tao": 283.55,
+    "pnl_pct": 28.36,
+    "n_positions": 9,
+    "root_stake": 150.02,
+    "free_cash": 751.2787,
+    "subnet_deployed": 382.3,
+    "n_trades_today": 0,
+    "n_score_drop_exits": 0,
+    "benchmark_eq_weight": 891.61,
+    "benchmark_mcw": 751.18,
+    "benchmark_root": 1017.57,
+    "alpha_vs_eq": 39.19,
+    "alpha_vs_mcw": 53.24
   }
 ]

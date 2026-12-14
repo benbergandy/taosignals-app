@@ -778,5 +778,18 @@
     "n_trades_today": 0,
     "benchmark_eq_weight": 827.47,
     "alpha_vs_eq": -12.43
+  },
+  {
+    "date": "2026-12-14",
+    "profile": "composite_v1_sleeved",
+    "model": "composite_v1 (drift_band)",
+    "portfolio_value": 697.89,
+    "pnl_tao": -302.11,
+    "pnl_pct": -30.21,
+    "n_positions": 5,
+    "free_cash": 0.0,
+    "n_trades_today": 0,
+    "benchmark_eq_weight": 825.34,
+    "alpha_vs_eq": -12.74
   }
 ]
