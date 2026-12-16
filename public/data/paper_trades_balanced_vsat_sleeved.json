@@ -3738,5 +3738,29 @@
     "tao": 50.0,
     "alpha_tokens": 9902.971611,
     "entry_price": 0.00504899
+  },
+  {
+    "date": "2026-12-16",
+    "type": "EXIT",
+    "netuid": 1,
+    "name": "Apex",
+    "tao": 48.5328,
+    "alpha_tokens": 9903.412558,
+    "exit_price": 0.00490061,
+    "entry_price": 0.00504899,
+    "entry_date": "2026-12-12",
+    "cost_basis_tao": 50.0,
+    "realized_pnl_tao": -1.4672,
+    "realized_pnl_pct": -2.93,
+    "days_held": 4
+  },
+  {
+    "date": "2026-12-16",
+    "type": "ENTRY",
+    "netuid": 124,
+    "name": "Swarm",
+    "tao": 50.0,
+    "alpha_tokens": 7765.711155,
+    "entry_price": 0.00643856
   }
 ]
