@@ -3660,5 +3660,29 @@
     "tao": 20.0,
     "alpha_tokens": 4123.808956,
     "entry_price": 0.00484989
+  },
+  {
+    "date": "2026-12-19",
+    "type": "EXIT",
+    "netuid": 120,
+    "name": "Affine",
+    "tao": 20.1983,
+    "alpha_tokens": 476.066133,
+    "exit_price": 0.04242759,
+    "entry_price": 0.04231782,
+    "entry_date": "2026-10-16",
+    "cost_basis_tao": 21.2422,
+    "realized_pnl_tao": -1.0439,
+    "realized_pnl_pct": -4.91,
+    "days_held": 64
+  },
+  {
+    "date": "2026-12-19",
+    "type": "ENTRY",
+    "netuid": 124,
+    "name": "Swarm",
+    "tao": 20.0,
+    "alpha_tokens": 3136.711496,
+    "entry_price": 0.0063761
   }
 ]

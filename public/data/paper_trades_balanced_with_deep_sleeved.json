@@ -3777,5 +3777,23 @@
     "tao": 50.0,
     "alpha_tokens": 10309.522391,
     "entry_price": 0.00484989
+  },
+  {
+    "date": "2026-12-19",
+    "type": "ENTRY",
+    "netuid": 124,
+    "name": "Swarm",
+    "tao": 50.0,
+    "alpha_tokens": 7841.778739,
+    "entry_price": 0.0063761
+  },
+  {
+    "date": "2026-12-19",
+    "type": "DECREASE",
+    "netuid": 120,
+    "name": "Affine",
+    "tao_removed": 50.7931,
+    "alpha_removed": 1197.170737,
+    "spot_price": 0.04242759
   }
 ]
