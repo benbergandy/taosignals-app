@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-20T12:08:29.994485+00:00",
-  "date": "2026-12-20",
+  "generated_at": "2026-12-21T12:08:44.013645+00:00",
+  "date": "2026-12-21",
   "total_tao": 1000.0,
   "root_stake": 150.0,
   "allocation_profile": "balanced_with_deep",
@@ -28,50 +28,50 @@
           "netuid": 24,
           "name": "ms.computer",
           "tao": 50.0,
-          "score": 0.5880892880049858,
+          "score": 0.5886841975499449,
           "rank": 1,
-          "moving_price": 0.00967432,
-          "tao_in": 13862.2579,
+          "moving_price": 0.00980619,
+          "tao_in": 14132.896,
           "source": "satellite"
         },
         {
           "netuid": 77,
           "name": "Liquidity",
           "tao": 50.0,
-          "score": 0.496284636536938,
+          "score": 0.4872486230088461,
           "rank": 2,
-          "moving_price": 0.00401354,
-          "tao_in": 10563.816,
-          "source": "satellite"
-        },
-        {
-          "netuid": 1,
-          "name": "Apex",
-          "tao": 50.0,
-          "score": 0.4669427722570247,
-          "rank": 3,
-          "moving_price": 0.00488514,
-          "tao_in": 19876.9861,
+          "moving_price": 0.00399336,
+          "tao_in": 10509.417,
           "source": "satellite"
         },
         {
           "netuid": 17,
           "name": "404\u2014GEN",
           "tao": 50.0,
-          "score": 0.4637222794102301,
-          "rank": 4,
-          "moving_price": 0.00494564,
-          "tao_in": 19477.0031,
+          "score": 0.47008970792346655,
+          "rank": 3,
+          "moving_price": 0.00493389,
+          "tao_in": 19427.7201,
           "source": "satellite"
         },
         {
           "netuid": 124,
           "name": "Swarm",
           "tao": 50.0,
-          "score": 0.4510524022374742,
+          "score": 0.4661603491712065,
+          "rank": 4,
+          "moving_price": 0.00639018,
+          "tao_in": 10592.3998,
+          "source": "satellite"
+        },
+        {
+          "netuid": 1,
+          "name": "Apex",
+          "tao": 50.0,
+          "score": 0.4569175974340594,
           "rank": 5,
-          "moving_price": 0.00638074,
-          "tao_in": 10583.1406,
+          "moving_price": 0.00486753,
+          "tao_in": 19828.1842,
           "source": "satellite"
         }
       ]
@@ -86,8 +86,8 @@
           "tao": 30.0,
           "score": 0.0,
           "rank": 1,
-          "moving_price": 0.05359203,
-          "tao_in": 181163.5499,
+          "moving_price": 0.05271751,
+          "tao_in": 178911.5308,
           "source": "deep_liquidity"
         },
         {
@@ -96,8 +96,8 @@
           "tao": 30.0,
           "score": 0.0,
           "rank": 2,
-          "moving_price": 0.04903491,
-          "tao_in": 133165.689,
+          "moving_price": 0.04902088,
+          "tao_in": 133186.0978,
           "source": "deep_liquidity"
         },
         {
@@ -106,8 +106,8 @@
           "tao": 30.0,
           "score": 0.0,
           "rank": 3,
-          "moving_price": 0.09505766,
-          "tao_in": 172260.6245,
+          "moving_price": 0.09466916,
+          "tao_in": 172485.6181,
           "source": "deep_liquidity"
         },
         {
@@ -116,8 +116,8 @@
           "tao": 30.0,
           "score": 0.0,
           "rank": 4,
-          "moving_price": 0.03674322,
-          "tao_in": 94259.9636,
+          "moving_price": 0.03753615,
+          "tao_in": 95997.2662,
           "source": "deep_liquidity"
         },
         {
@@ -126,8 +126,8 @@
           "tao": 30.0,
           "score": 0.0,
           "rank": 5,
-          "moving_price": 0.04192871,
-          "tao_in": 73572.2328,
+          "moving_price": 0.04180656,
+          "tao_in": 73427.8122,
           "source": "deep_liquidity"
         }
       ]
@@ -138,50 +138,50 @@
       "netuid": 24,
       "name": "ms.computer",
       "tao": 50.0,
-      "score": 0.5880892880049858,
+      "score": 0.5886841975499449,
       "rank": 1,
-      "moving_price": 0.00967432,
-      "tao_in": 13862.2579,
+      "moving_price": 0.00980619,
+      "tao_in": 14132.896,
       "source": "satellite"
     },
     "77": {
       "netuid": 77,
       "name": "Liquidity",
       "tao": 50.0,
-      "score": 0.496284636536938,
+      "score": 0.4872486230088461,
       "rank": 2,
-      "moving_price": 0.00401354,
-      "tao_in": 10563.816,
-      "source": "satellite"
-    },
-    "1": {
-      "netuid": 1,
-      "name": "Apex",
-      "tao": 50.0,
-      "score": 0.4669427722570247,
-      "rank": 3,
-      "moving_price": 0.00488514,
-      "tao_in": 19876.9861,
+      "moving_price": 0.00399336,
+      "tao_in": 10509.417,
       "source": "satellite"
     },
     "17": {
       "netuid": 17,
       "name": "404\u2014GEN",
       "tao": 50.0,
-      "score": 0.4637222794102301,
-      "rank": 4,
-      "moving_price": 0.00494564,
-      "tao_in": 19477.0031,
+      "score": 0.47008970792346655,
+      "rank": 3,
+      "moving_price": 0.00493389,
+      "tao_in": 19427.7201,
       "source": "satellite"
     },
     "124": {
       "netuid": 124,
       "name": "Swarm",
       "tao": 50.0,
-      "score": 0.4510524022374742,
+      "score": 0.4661603491712065,
+      "rank": 4,
+      "moving_price": 0.00639018,
+      "tao_in": 10592.3998,
+      "source": "satellite"
+    },
+    "1": {
+      "netuid": 1,
+      "name": "Apex",
+      "tao": 50.0,
+      "score": 0.4569175974340594,
       "rank": 5,
-      "moving_price": 0.00638074,
-      "tao_in": 10583.1406,
+      "moving_price": 0.00486753,
+      "tao_in": 19828.1842,
       "source": "satellite"
     },
     "64": {
@@ -190,8 +190,8 @@
       "tao": 30.0,
       "score": 0.0,
       "rank": 1,
-      "moving_price": 0.05359203,
-      "tao_in": 181163.5499,
+      "moving_price": 0.05271751,
+      "tao_in": 178911.5308,
       "source": "deep_liquidity"
     },
     "4": {
@@ -200,8 +200,8 @@
       "tao": 30.0,
       "score": 0.0,
       "rank": 2,
-      "moving_price": 0.04903491,
-      "tao_in": 133165.689,
+      "moving_price": 0.04902088,
+      "tao_in": 133186.0978,
       "source": "deep_liquidity"
     },
     "51": {
@@ -210,8 +210,8 @@
       "tao": 30.0,
       "score": 0.0,
       "rank": 3,
-      "moving_price": 0.09505766,
-      "tao_in": 172260.6245,
+      "moving_price": 0.09466916,
+      "tao_in": 172485.6181,
       "source": "deep_liquidity"
     },
     "8": {
@@ -220,8 +220,8 @@
       "tao": 30.0,
       "score": 0.0,
       "rank": 4,
-      "moving_price": 0.03674322,
-      "tao_in": 94259.9636,
+      "moving_price": 0.03753615,
+      "tao_in": 95997.2662,
       "source": "deep_liquidity"
     },
     "120": {
@@ -230,8 +230,8 @@
       "tao": 30.0,
       "score": 0.0,
       "rank": 5,
-      "moving_price": 0.04192871,
-      "tao_in": 73572.2328,
+      "moving_price": 0.04180656,
+      "tao_in": 73427.8122,
       "source": "deep_liquidity"
     }
   },
