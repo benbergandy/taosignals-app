@@ -3738,5 +3738,53 @@
     "tao": 150.0,
     "alpha_tokens": 23525.336216,
     "entry_price": 0.0063761
+  },
+  {
+    "date": "2026-12-22",
+    "type": "EXIT",
+    "netuid": 17,
+    "name": "404\u2014GEN",
+    "tao": 144.3357,
+    "alpha_tokens": 25428.668807,
+    "exit_price": 0.0056761,
+    "entry_price": 0.00590459,
+    "entry_date": "2026-11-23",
+    "cost_basis_tao": 150.0,
+    "realized_pnl_tao": -5.6643,
+    "realized_pnl_pct": -3.78,
+    "days_held": 29
+  },
+  {
+    "date": "2026-12-22",
+    "type": "EXIT",
+    "netuid": 1,
+    "name": "Apex",
+    "tao": 153.6601,
+    "alpha_tokens": 30933.396102,
+    "exit_price": 0.00496745,
+    "entry_price": 0.00484989,
+    "entry_date": "2026-12-17",
+    "cost_basis_tao": 150.0,
+    "realized_pnl_tao": 3.6601,
+    "realized_pnl_pct": 2.44,
+    "days_held": 5
+  },
+  {
+    "date": "2026-12-22",
+    "type": "ENTRY",
+    "netuid": 19,
+    "name": "blockmachine",
+    "tao": 150.0,
+    "alpha_tokens": 21176.220891,
+    "entry_price": 0.00708342
+  },
+  {
+    "date": "2026-12-22",
+    "type": "ENTRY",
+    "netuid": 44,
+    "name": "Score",
+    "tao": 150.0,
+    "alpha_tokens": 6365.659815,
+    "entry_price": 0.02356394
   }
 ]
