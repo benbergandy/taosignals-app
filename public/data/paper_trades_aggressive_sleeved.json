@@ -3786,5 +3786,53 @@
     "tao": 150.0,
     "alpha_tokens": 6365.659815,
     "entry_price": 0.02356394
+  },
+  {
+    "date": "2026-12-23",
+    "type": "EXIT",
+    "netuid": 77,
+    "name": "Liquidity",
+    "tao": 132.3904,
+    "alpha_tokens": 35693.818271,
+    "exit_price": 0.00370906,
+    "entry_price": 0.00420618,
+    "entry_date": "2026-12-05",
+    "cost_basis_tao": 150.0,
+    "realized_pnl_tao": -17.6096,
+    "realized_pnl_pct": -11.74,
+    "days_held": 18
+  },
+  {
+    "date": "2026-12-23",
+    "type": "EXIT",
+    "netuid": 44,
+    "name": "Score",
+    "tao": 155.0925,
+    "alpha_tokens": 6366.011614,
+    "exit_price": 0.02436258,
+    "entry_price": 0.02356394,
+    "entry_date": "2026-12-22",
+    "cost_basis_tao": 150.0,
+    "realized_pnl_tao": 5.0925,
+    "realized_pnl_pct": 3.39,
+    "days_held": 1
+  },
+  {
+    "date": "2026-12-23",
+    "type": "ENTRY",
+    "netuid": 1,
+    "name": "Apex",
+    "tao": 150.0,
+    "alpha_tokens": 30273.530888,
+    "entry_price": 0.00495482
+  },
+  {
+    "date": "2026-12-23",
+    "type": "ENTRY",
+    "netuid": 62,
+    "name": "Ridges",
+    "tao": 150.0,
+    "alpha_tokens": 25071.420996,
+    "entry_price": 0.00598291
   }
 ]
