@@ -3762,5 +3762,29 @@
     "tao": 90.0,
     "alpha_tokens": 15042.852598,
     "entry_price": 0.00598291
+  },
+  {
+    "date": "2026-12-24",
+    "type": "EXIT",
+    "netuid": 124,
+    "name": "Swarm",
+    "tao": 94.7098,
+    "alpha_tokens": 14121.606355,
+    "exit_price": 0.00670673,
+    "entry_price": 0.0063761,
+    "entry_date": "2026-12-19",
+    "cost_basis_tao": 90.0,
+    "realized_pnl_tao": 4.7098,
+    "realized_pnl_pct": 5.23,
+    "days_held": 5
+  },
+  {
+    "date": "2026-12-24",
+    "type": "ENTRY",
+    "netuid": 44,
+    "name": "Autonomy",
+    "tao": 90.0,
+    "alpha_tokens": 3661.232247,
+    "entry_price": 0.02458189
   }
 ]

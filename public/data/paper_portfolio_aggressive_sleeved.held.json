@@ -3,67 +3,67 @@
   "profile": "aggressive",
   "total_tao": 1000.0,
   "root_stake": 50.0053,
-  "accumulated_root_yield": 3.80862,
+  "accumulated_root_yield": 3.835219,
   "positions": {
     "24": {
-      "tao": 140.66,
+      "tao": 133.8855,
       "name": "ms.computer",
       "entry_date": "2026-12-09",
       "entry_price": 0.01035624,
       "entry_tao": 150.0,
-      "alpha_tokens": 14501.839176,
-      "accumulated_emission_tokens": 17.814402,
-      "accumulated_emission_tao": 0.172174,
+      "alpha_tokens": 14503.088826,
+      "accumulated_emission_tokens": 19.064052,
+      "accumulated_emission_tao": 0.18371,
       "source": "satellite",
       "entry_score": 0.5202724459649876
     },
-    "124": {
-      "tao": 154.4822,
-      "name": "Swarm",
-      "entry_date": "2026-12-19",
-      "entry_price": 0.0063761,
-      "entry_tao": 150.0,
-      "alpha_tokens": 23533.784973,
-      "accumulated_emission_tokens": 8.448757,
-      "accumulated_emission_tao": 0.054655,
-      "source": "satellite",
-      "entry_score": 0.44160100307988787
-    },
     "19": {
-      "tao": 149.1553,
+      "tao": 148.1537,
       "name": "blockmachine",
       "entry_date": "2026-12-22",
       "entry_price": 0.00708342,
       "entry_tao": 150.0,
-      "alpha_tokens": 21176.900063,
-      "accumulated_emission_tokens": 0.679172,
-      "accumulated_emission_tao": 0.004784,
+      "alpha_tokens": 21177.57678,
+      "accumulated_emission_tokens": 1.355889,
+      "accumulated_emission_tao": 0.009518,
       "source": "satellite",
       "entry_score": 0.45557444918745194
     },
     "1": {
-      "tao": 150.0,
+      "tao": 148.9736,
       "name": "Apex",
       "entry_date": "2026-12-23",
       "entry_price": 0.00495482,
       "entry_tao": 150.0,
-      "alpha_tokens": 30273.530888,
-      "accumulated_emission_tokens": 0.0,
-      "accumulated_emission_tao": 0.0,
+      "alpha_tokens": 30274.490071,
+      "accumulated_emission_tokens": 0.959183,
+      "accumulated_emission_tao": 0.00472,
       "source": "satellite",
       "entry_score": 0.4278896185938816
     },
     "62": {
-      "tao": 150.0,
+      "tao": 150.098,
       "name": "Ridges",
       "entry_date": "2026-12-23",
       "entry_price": 0.00598291,
       "entry_tao": 150.0,
-      "alpha_tokens": 25071.420996,
+      "alpha_tokens": 25072.294901,
+      "accumulated_emission_tokens": 0.873905,
+      "accumulated_emission_tao": 0.005232,
+      "source": "satellite",
+      "entry_score": 0.39822914405283694
+    },
+    "44": {
+      "tao": 150.0,
+      "name": "Autonomy",
+      "entry_date": "2026-12-24",
+      "entry_price": 0.02458189,
+      "entry_tao": 150.0,
+      "alpha_tokens": 6102.053746,
       "accumulated_emission_tokens": 0.0,
       "accumulated_emission_tao": 0.0,
       "source": "satellite",
-      "entry_score": 0.39822914405283694
+      "entry_score": 0.385268979672247
     }
   },
   "benchmark_eq_prices": {
@@ -125,7 +125,7 @@
     "4": 0.0565113962686679,
     "44": 0.046182397083461724
   },
-  "benchmark_eq_emissions": 89.116443,
+  "benchmark_eq_emissions": 89.62194,
   "benchmark_mcw_prices": {
     "111": {
       "price": 0.003947753061847744,
@@ -356,7 +356,7 @@
       "weight": 0.11310667125859732
     }
   },
-  "benchmark_mcw_emissions": 27.582027,
-  "benchmark_root_value": 1018.5304,
-  "free_cash": 199.1078
+  "benchmark_mcw_emissions": 27.719135,
+  "benchmark_root_value": 1018.6391,
+  "free_cash": 206.9836
 }
