@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-24 12:08 UTC",
-  "date": "2026-12-24",
+  "generated_at": "2026-12-25 12:07 UTC",
+  "date": "2026-12-25",
   "regime": "NORMAL",
-  "composite_score": 0.275,
+  "composite_score": 0.25,
   "indicators": {
     "drawdown_velocity": {
-      "severity": 0.1,
-      "cum_3d_pct": 256.1,
-      "cum_7d_pct": 260.03,
-      "avg_daily_pct": 78.3124
+      "severity": 0,
+      "cum_3d_pct": 12310.63,
+      "cum_7d_pct": 12526.27,
+      "avg_daily_pct": 428.5447
     },
     "correlation_spike": {
       "severity": 0,
-      "recent_corr": 0.081,
-      "baseline_corr": 0.0588,
-      "spike": 0.0222
+      "recent_corr": 0.1234,
+      "baseline_corr": 0.094,
+      "spike": 0.0294
     },
     "flow_direction": {
       "severity": 0.8,
@@ -23,15 +23,15 @@
     },
     "pool_drain": {
       "severity": 0,
-      "avg_change_7d_pct": 1.78,
-      "pct_draining": 13.9,
-      "proj_7d_pct": 1.78
+      "avg_change_7d_pct": 2.22,
+      "pct_draining": 13.0,
+      "proj_7d_pct": 2.22
     },
     "breadth": {
       "severity": 0.6,
-      "pct_negative": 81.5,
-      "n_negative": 110,
-      "n_total": 135
+      "pct_negative": 86.8,
+      "n_negative": 118,
+      "n_total": 136
     }
   },
   "adjustments": {

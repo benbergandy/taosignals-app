@@ -3804,5 +3804,29 @@
     "tao": 20.0,
     "alpha_tokens": 813.607166,
     "entry_price": 0.02458189
+  },
+  {
+    "date": "2026-12-25",
+    "type": "EXIT",
+    "netuid": 44,
+    "name": "Autonomy",
+    "tao": 19.9705,
+    "alpha_tokens": 813.652527,
+    "exit_price": 0.02454431,
+    "entry_price": 0.02458189,
+    "entry_date": "2026-12-24",
+    "cost_basis_tao": 20.0,
+    "realized_pnl_tao": -0.0295,
+    "realized_pnl_pct": -0.15,
+    "days_held": 1
+  },
+  {
+    "date": "2026-12-25",
+    "type": "ENTRY",
+    "netuid": 85,
+    "name": "Vidaio",
+    "tao": 20.0,
+    "alpha_tokens": 7282.588135,
+    "entry_price": 0.00274628
   }
 ]
