@@ -3810,5 +3810,29 @@
     "tao": 90.0,
     "alpha_tokens": 32771.646609,
     "entry_price": 0.00274628
+  },
+  {
+    "date": "2026-12-30",
+    "type": "EXIT",
+    "netuid": 19,
+    "name": "blockmachine",
+    "tao": 84.2443,
+    "alpha_tokens": 12708.948576,
+    "exit_price": 0.00662874,
+    "entry_price": 0.00708342,
+    "entry_date": "2026-12-22",
+    "cost_basis_tao": 90.0,
+    "realized_pnl_tao": -5.7557,
+    "realized_pnl_pct": -6.4,
+    "days_held": 8
+  },
+  {
+    "date": "2026-12-30",
+    "type": "ENTRY",
+    "netuid": 63,
+    "name": "Enigma",
+    "tao": 90.0,
+    "alpha_tokens": 27864.746131,
+    "entry_price": 0.00322989
   }
 ]
