@@ -529,5 +529,59 @@
     "tao": 118.0013,
     "cost_tao": 0.970783,
     "spot_price": 0.00163792
+  },
+  {
+    "date": "2026-12-31",
+    "type": "BUY",
+    "netuid": 8,
+    "name": "Vanta",
+    "tao": 117.0861,
+    "cost_tao": 0.089384,
+    "spot_price": 0.03867579
+  },
+  {
+    "date": "2026-12-31",
+    "type": "SELL",
+    "netuid": 27,
+    "name": "Komms",
+    "tao": 113.1485,
+    "cost_tao": 0.618991,
+    "spot_price": 0.00153092
+  },
+  {
+    "date": "2026-12-31",
+    "type": "BUY",
+    "netuid": 44,
+    "name": "Autonomy",
+    "tao": 117.0861,
+    "cost_tao": 0.107525,
+    "spot_price": 0.0286214
+  },
+  {
+    "date": "2026-12-31",
+    "type": "SELL",
+    "netuid": 53,
+    "name": "engy",
+    "tao": 119.7315,
+    "cost_tao": 0.138505,
+    "spot_price": 0.0304771
+  },
+  {
+    "date": "2026-12-31",
+    "type": "BUY",
+    "netuid": 60,
+    "name": "Bitsec.ai",
+    "tao": 117.0861,
+    "cost_tao": 0.619864,
+    "spot_price": 0.00233183
+  },
+  {
+    "date": "2026-12-31",
+    "type": "SELL",
+    "netuid": 120,
+    "name": "Affine",
+    "tao": 108.9545,
+    "cost_tao": 0.095904,
+    "spot_price": 0.03409082
   }
 ]

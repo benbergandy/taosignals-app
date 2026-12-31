@@ -2,133 +2,133 @@
   "start_date": "2026-05-24",
   "profile": "balanced_with_deep",
   "total_tao": 1000.0,
-  "root_stake": 150.0136,
-  "accumulated_root_yield": 9.744335,
+  "root_stake": 150.0135,
+  "accumulated_root_yield": 9.825163,
   "positions": {
     "4": {
       "netuid": 4,
       "name": "Targon",
-      "alpha_tokens": 564.721225,
+      "alpha_tokens": 564.744651,
       "entry_price": 0.0565114,
       "entry_date": "2026-05-24",
       "entry_tao": 36.7129,
-      "accumulated_emission_tokens": 5.784999,
-      "accumulated_emission_tao": 0.306722,
+      "accumulated_emission_tokens": 5.808425,
+      "accumulated_emission_tao": 0.307756,
       "source": "",
       "entry_score": -0.4217892479884005,
-      "tao": 25.1121
+      "tao": 24.9344
     },
     "120": {
       "netuid": 120,
       "name": "Affine",
-      "alpha_tokens": 707.778994,
+      "alpha_tokens": 707.836122,
       "entry_price": 0.06463088,
       "entry_date": "2026-05-24",
       "entry_tao": 46.3592,
-      "accumulated_emission_tokens": 21.589189,
-      "accumulated_emission_tao": 0.984492,
+      "accumulated_emission_tokens": 21.646317,
+      "accumulated_emission_tao": 0.98644,
       "source": "",
       "entry_score": -0.7987249392049018,
-      "tao": 24.3824
+      "tao": 24.1307
     },
     "64": {
       "netuid": 64,
       "name": "Chutes",
-      "alpha_tokens": 418.536442,
+      "alpha_tokens": 418.551949,
       "entry_price": 0.06862279,
       "entry_date": "2026-05-24",
       "entry_tao": 28.4202,
-      "accumulated_emission_tokens": 3.484155,
-      "accumulated_emission_tao": 0.241196,
+      "accumulated_emission_tokens": 3.499662,
+      "accumulated_emission_tao": 0.242071,
       "source": "",
       "entry_score": -0.6469452492678007,
-      "tao": 23.3979
+      "tao": 23.6114
     },
     "51": {
       "netuid": 51,
       "name": "lium.io",
-      "alpha_tokens": 276.810565,
+      "alpha_tokens": 276.831742,
       "entry_price": 0.05184102,
       "entry_date": "2026-05-24",
       "entry_tao": 24.5342,
-      "accumulated_emission_tokens": 14.231661,
-      "accumulated_emission_tao": 0.903245,
+      "accumulated_emission_tokens": 14.252838,
+      "accumulated_emission_tao": 0.905787,
       "source": "",
       "entry_score": -0.5540791129673323,
-      "tao": 33.6278
+      "tao": 33.2253
     },
     "8": {
       "netuid": 8,
       "name": "Vanta",
-      "alpha_tokens": 966.985922,
+      "alpha_tokens": 967.032864,
       "entry_price": 0.03232755,
       "entry_date": "2026-05-24",
       "entry_tao": 33.0352,
-      "accumulated_emission_tokens": 10.211504,
-      "accumulated_emission_tao": 0.325237,
+      "accumulated_emission_tokens": 10.258446,
+      "accumulated_emission_tao": 0.327053,
       "source": "",
       "entry_score": -0.17757608004887376,
-      "tao": 37.5302
+      "tao": 37.4008
     },
     "24": {
-      "tao": 45.0999,
+      "tao": 39.987,
       "name": "ms.computer",
       "entry_date": "2026-12-09",
       "entry_price": 0.01035624,
       "entry_tao": 50.0,
-      "alpha_tokens": 4836.850879,
-      "accumulated_emission_tokens": 8.842621,
-      "accumulated_emission_tao": 0.083196,
+      "alpha_tokens": 4837.235138,
+      "accumulated_emission_tokens": 9.22688,
+      "accumulated_emission_tao": 0.086372,
       "source": "satellite",
       "entry_score": 0.5202724459649876
     },
     "1": {
-      "tao": 48.964,
+      "tao": 48.914,
       "name": "Apex",
       "entry_date": "2026-12-23",
       "entry_price": 0.00495482,
       "entry_tao": 50.0,
-      "alpha_tokens": 10093.416918,
-      "accumulated_emission_tokens": 2.239955,
-      "accumulated_emission_tao": 0.010969,
+      "alpha_tokens": 10093.727169,
+      "accumulated_emission_tokens": 2.550206,
+      "accumulated_emission_tao": 0.012472,
       "source": "satellite",
       "entry_score": 0.4278896185938816
     },
     "62": {
-      "tao": 48.6564,
+      "tao": 48.5836,
       "name": "Ridges",
       "entry_date": "2026-12-23",
       "entry_price": 0.00598291,
       "entry_tao": 50.0,
-      "alpha_tokens": 8359.177571,
-      "accumulated_emission_tokens": 2.037239,
-      "accumulated_emission_tao": 0.012119,
+      "alpha_tokens": 8359.457852,
+      "accumulated_emission_tokens": 2.31752,
+      "accumulated_emission_tao": 0.013748,
       "source": "satellite",
       "entry_score": 0.39822914405283694
     },
-    "85": {
-      "tao": 50.1455,
-      "name": "Vidaio",
-      "entry_date": "2026-12-25",
-      "entry_price": 0.00274628,
-      "entry_tao": 50.0,
-      "alpha_tokens": 18208.002516,
-      "accumulated_emission_tokens": 1.532178,
-      "accumulated_emission_tao": 0.004141,
-      "source": "satellite",
-      "entry_score": 0.44881142566233684
-    },
     "63": {
-      "tao": 50.0,
+      "tao": 49.3001,
       "name": "Enigma",
       "entry_date": "2026-12-30",
       "entry_price": 0.00322989,
       "entry_tao": 50.0,
-      "alpha_tokens": 15480.414517,
+      "alpha_tokens": 15481.029862,
+      "accumulated_emission_tokens": 0.615345,
+      "accumulated_emission_tao": 0.00196,
+      "source": "satellite",
+      "entry_score": 0.3991104240556628
+    },
+    "34": {
+      "tao": 50.0,
+      "name": "Yugos",
+      "entry_date": "2026-12-31",
+      "entry_price": 0.01024136,
+      "entry_tao": 50.0,
+      "alpha_tokens": 4882.163805,
       "accumulated_emission_tokens": 0.0,
       "accumulated_emission_tao": 0.0,
       "source": "satellite",
-      "entry_score": 0.3991104240556628
+      "entry_score": 0.35981960976440536
     }
   },
   "benchmark_eq_prices": {
@@ -190,7 +190,7 @@
     "4": 0.0565113962686679,
     "44": 0.046182397083461724
   },
-  "benchmark_eq_emissions": 91.699168,
+  "benchmark_eq_emissions": 91.943918,
   "benchmark_mcw_prices": {
     "111": {
       "price": 0.003947753061847744,
@@ -421,7 +421,7 @@
       "weight": 0.11310667125859732
     }
   },
-  "benchmark_mcw_emissions": 28.361574,
-  "benchmark_root_value": 1019.2559,
-  "free_cash": 746.6557
+  "benchmark_mcw_emissions": 28.45017,
+  "benchmark_root_value": 1019.3478,
+  "free_cash": 746.3425
 }

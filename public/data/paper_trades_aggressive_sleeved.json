@@ -3906,5 +3906,29 @@
     "tao": 150.0,
     "alpha_tokens": 46441.243551,
     "entry_price": 0.00322989
+  },
+  {
+    "date": "2026-12-31",
+    "type": "EXIT",
+    "netuid": 85,
+    "name": "Vidaio",
+    "tao": 148.8176,
+    "alpha_tokens": 54625.169991,
+    "exit_price": 0.00272434,
+    "entry_price": 0.00274628,
+    "entry_date": "2026-12-25",
+    "cost_basis_tao": 150.0,
+    "realized_pnl_tao": -1.1824,
+    "realized_pnl_pct": -0.79,
+    "days_held": 6
+  },
+  {
+    "date": "2026-12-31",
+    "type": "ENTRY",
+    "netuid": 34,
+    "name": "Yugos",
+    "tao": 150.0,
+    "alpha_tokens": 14646.491415,
+    "entry_price": 0.01024136
   }
 ]
