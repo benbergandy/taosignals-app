@@ -4157,5 +4157,24 @@
     "benchmark_root": 1019.35,
     "alpha_vs_eq": 54.89,
     "alpha_vs_mcw": 71.25
+  },
+  {
+    "date": "2027-01-01",
+    "profile": "balanced_vsat_sleeved",
+    "model": "vsat_combined_score + core_v3_pca_var_weighted",
+    "portfolio_value": 1380.2,
+    "pnl_tao": 380.2,
+    "pnl_pct": 38.02,
+    "n_positions": 5,
+    "root_stake": 150.01,
+    "free_cash": 993.7986,
+    "subnet_deployed": 236.4,
+    "n_trades_today": 4,
+    "n_score_drop_exits": 0,
+    "benchmark_eq_weight": 824.92,
+    "benchmark_mcw": 666.48,
+    "benchmark_root": 1019.44,
+    "alpha_vs_eq": 55.53,
+    "alpha_vs_mcw": 71.37
   }
 ]

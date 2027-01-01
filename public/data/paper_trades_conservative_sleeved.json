@@ -3876,5 +3876,53 @@
     "tao": 20.0,
     "alpha_tokens": 1952.865522,
     "entry_price": 0.01024136
+  },
+  {
+    "date": "2027-01-01",
+    "type": "EXIT",
+    "netuid": 34,
+    "name": "Yugos",
+    "tao": 20.0009,
+    "alpha_tokens": 1952.942673,
+    "exit_price": 0.01024142,
+    "entry_price": 0.01024136,
+    "entry_date": "2026-12-31",
+    "cost_basis_tao": 20.0,
+    "realized_pnl_tao": 0.0009,
+    "realized_pnl_pct": 0.0,
+    "days_held": 1
+  },
+  {
+    "date": "2027-01-01",
+    "type": "EXIT",
+    "netuid": 63,
+    "name": "Enigma",
+    "tao": 19.6075,
+    "alpha_tokens": 6192.658838,
+    "exit_price": 0.00316625,
+    "entry_price": 0.00322989,
+    "entry_date": "2026-12-30",
+    "cost_basis_tao": 20.0,
+    "realized_pnl_tao": -0.3925,
+    "realized_pnl_pct": -1.96,
+    "days_held": 2
+  },
+  {
+    "date": "2027-01-01",
+    "type": "ENTRY",
+    "netuid": 85,
+    "name": "Vidaio",
+    "tao": 20.0,
+    "alpha_tokens": 7266.912942,
+    "entry_price": 0.0027522
+  },
+  {
+    "date": "2027-01-01",
+    "type": "ENTRY",
+    "netuid": 93,
+    "name": "Bitcast",
+    "tao": 20.0,
+    "alpha_tokens": 1607.949241,
+    "entry_price": 0.0124382
   }
 ]
