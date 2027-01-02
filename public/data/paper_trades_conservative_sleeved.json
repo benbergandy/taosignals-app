@@ -3924,5 +3924,29 @@
     "tao": 20.0,
     "alpha_tokens": 1607.949241,
     "entry_price": 0.0124382
+  },
+  {
+    "date": "2027-01-02",
+    "type": "EXIT",
+    "netuid": 93,
+    "name": "Bitcast",
+    "tao": 20.0518,
+    "alpha_tokens": 1608.081954,
+    "exit_price": 0.01246936,
+    "entry_price": 0.0124382,
+    "entry_date": "2027-01-01",
+    "cost_basis_tao": 20.0,
+    "realized_pnl_tao": 0.0518,
+    "realized_pnl_pct": 0.26,
+    "days_held": 1
+  },
+  {
+    "date": "2027-01-02",
+    "type": "ENTRY",
+    "netuid": 34,
+    "name": "Yugos",
+    "tao": 20.0,
+    "alpha_tokens": 1947.417478,
+    "entry_price": 0.01027001
   }
 ]
